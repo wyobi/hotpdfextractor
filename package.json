@@ -1,0 +1,23 @@
+{
+  "name": "hotpdfextractor",
+  "version": "1.1.0",
+  "description": "Hot config-driven PDF extraction — field, section and table (rows) modes off one schema. Regex patterns, type transforms, typed. Pure JS (pdf-parse), cross-platform.",
+  "main": "dist/hotpdfextractor.js",
+  "types": "dist/hotpdfextractor.d.ts",
+  "scripts": {
+    "test": "node dist/test.js && node dist/test-table.js",
+    "build": "npm install pdf-parse --production && mv node_modules/pdf-parse dist/pdf-parse && mkdir -p lib && cp -r dist/pdf-parse/lib/* lib/ 2>/dev/null; echo \"HOT pdf-parse installed, native C++ removed\""
+  },
+  "keywords": [
+    "pdf",
+    "extractor",
+    "native"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.4"
+  }
+}

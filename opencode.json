@@ -1,0 +1,35 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "lmstudio": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "LM Studio (local)",
+      "options": {
+        "baseURL": "http://127.0.0.1:1234/v1"
+      },
+      "models": {
+        "qwable-9b-claude-fable-5-mlx": {
+          "name": "Qwable 9B Claude Fable 5 MLX (local)"
+        }
+      }
+    },
+    "agents": {
+      "hotpdf": {
+        "tools": [
+          {
+            "name": "python-tool",
+            "options": {
+              "always_on": true,
+              "include_input_in_chat_history": false
+            }
+          }
+        ],
+        "specs": {
+          "streaming": true,
+          "streaming_include_input_in_chat_history": false,
+          "description": "Hot PDF extraction: field-driven data from PDFs with regex config, page-range targeting and priority ordering. Fast, lean, streaming-ready."
+        }
+      }
+    }
+  }
+}
